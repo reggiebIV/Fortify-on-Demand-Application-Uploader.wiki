@@ -1,10 +1,10 @@
 # Setting up your spreadsheet
 The first section of this documentation provides information about setting up the spreadsheet that will be the data source for your upload. The instructions here should be followed precisely. Both in the options that are provided in the spreadsheet cells where options are limited, and the columns must be left in the same order. At the end of this documentation you will find information about running the uploader script. 
 ## Application Name
-**Required **
+**Required**
 Description: Name of your application
 ## Business Criticality
-**Required **
+**Required**
 Options: High, Medium, Low 
 Description: this refers to the importance of the application to your business, and is used to determine things like the star rating required to earn a passing assessment
 ## Application Type
